@@ -11,5 +11,7 @@ Cooling within the processor can happen through a reduction of processing power 
 
 If a motherboard is to have any purpose it needs to be able to connect to various other components of the computer. Expansion slots offer the ability to expand the capacity in which a motherboard is capable of holding. An accelerated graphics port is a dated way of aiding in the bottleneck that occurred in the video adapter due to an adapter that was shared with other busses. This method has since been replaced by PCIE which is a much more effective and efficient solution that allows for data to be transferred quicker and in both directions.
 
-The chips in a motherboard that control various specifications, such as maximum memory, the capacity for multiple CPUs, or whether a computer supports the recent versions of PCIe are called a chipset. Today some of the functions of a chipset are independently handled through the process. The size in which a motherboard comes in is referred to as the form factor.
+The chips in a motherboard that control various specifications, such as maximum memory, the capacity for multiple CPUs, or whether a computer supports the recent versions of PCIe are called a chipset. Today some of the functions of a chipset are independently handled through the process. The size in which a motherboard comes in is refer
+[Reading Journal Entry - Processors - Isaiah River.docx](https://github.com/Isaiah-River/SYS-140-01-Systems-Fundamentals-Isaiah-River/files/10520676/Reading.Journal.Entry.-.Processors.-.Isaiah.River.docx)
+red to as the form factor.
 
