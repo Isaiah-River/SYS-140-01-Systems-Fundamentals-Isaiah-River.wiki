@@ -1,0 +1,4 @@
+For today's lab we familiarized ourselves more with scripting. This lab took place in our Kali VMs, and we started by creating a simple script which looks as follows:
+#!/bin/bash
+# A simple script
+After this we saved the file as an .sh file. We then went into the file permissions and allowed the script to run as a program. We then used the terminal to run the command using the directory of the file. After this we used a script to display the weather and snipped the output of that. After this we recreated a test from our first scripting lab where we ran a script to determine if a file was in a directory or not. After this we used a python script to translate our names into pig latin. In order to do so, we had to save the file as a .py file and then run it from the terminal using the command python3.
