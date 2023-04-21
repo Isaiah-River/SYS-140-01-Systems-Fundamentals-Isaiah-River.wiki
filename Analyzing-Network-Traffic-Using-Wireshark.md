@@ -1,0 +1,2 @@
+For today's lab we worked in Wireshark to analyze forensic information. We began by sorting for email information by using POP, SMTP, and IMAP as filters.
+After this we looked for information concerning the case. After this we learned that the password was sent via a private message. We then searched by HTTP and went through the potential chat packets to reveal the password.
